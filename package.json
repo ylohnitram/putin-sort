@@ -1,0 +1,49 @@
+{
+  "name": "putin-sort",
+  "version": "1.0.0",
+  "description": "The most stable sorting algorithm. Elements that disagree with the order simply... disappear.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": ["dist"],
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target node && bun run build:types",
+    "build:types": "tsc -p tsconfig.build.json",
+    "test": "bun test",
+    "prepublishOnly": "bun run build",
+    "demo": "bun run src/demo.ts"
+  },
+  "keywords": [
+    "sort",
+    "sorting",
+    "putin",
+    "meme",
+    "algorithm",
+    "putin-sort",
+    "joke",
+    "humor",
+    "defenestration",
+    "special-military-operation"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ylohnitram/putin-sort.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ylohnitram/putin-sort/issues"
+  },
+  "homepage": "https://github.com/ylohnitram/putin-sort#readme",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
